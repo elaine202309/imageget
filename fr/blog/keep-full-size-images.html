@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<link rel="canonical" href="https://imageget.rayyao.com/fr/blog/keep-full-size-images.html" />
+<meta property="og:site_name" content="ImageGet" />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://imageget.rayyao.com/fr/blog/keep-full-size-images.html" />
+<meta property="og:title" content="Ne garder que les images en taille réelle – Guide — ImageGet" />
+<meta property="og:description" content="Une page cache des dizaines d'icônes et de vignettes derrière les photos que vous voulez vraiment. Voici comment le filtre de taille d'ImageGet ne laisse que les images en pleine résolution." />
+<meta property="og:image" content="https://imageget.rayyao.com/images/og-keep-full-size-images.jpg" />
+<meta property="og:image:type" content="image/jpeg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="ImageGet — enregistrer photos et vidéos du web en un geste" />
+<meta property="og:locale" content="fr_FR" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Ne garder que les images en taille réelle – Guide — ImageGet" />
+<meta name="twitter:description" content="Une page cache des dizaines d'icônes et de vignettes derrière les photos que vous voulez vraiment. Voici comment le filtre de taille d'ImageGet ne laisse que les images en pleine résolution." />
+<meta name="twitter:image" content="https://imageget.rayyao.com/images/og-keep-full-size-images.jpg" />
+<title>Ne garder que les images en taille réelle – Guide — ImageGet</title>
+<meta name="description" content="Une page cache des dizaines d'icônes et de vignettes derrière les photos que vous voulez vraiment. Voici comment le filtre de taille d'ImageGet ne laisse que les images en pleine résolution." />
+<link rel="icon" type="image/png" href="../../images/imageget.png" />
+<meta name="google-site-verification" content="fKMPGIHzQejo5i1IyGI4EdbKFSJUtiFocqQJe095gkk" />
+<link rel="alternate" hreflang="en" href="https://imageget.rayyao.com/blog/keep-full-size-images.html" />
+<link rel="alternate" hreflang="de" href="https://imageget.rayyao.com/de/blog/keep-full-size-images.html" />
+<link rel="alternate" hreflang="fr" href="https://imageget.rayyao.com/fr/blog/keep-full-size-images.html" />
+<link rel="alternate" hreflang="it" href="https://imageget.rayyao.com/it/blog/keep-full-size-images.html" />
+<link rel="alternate" hreflang="ja" href="https://imageget.rayyao.com/ja/blog/keep-full-size-images.html" />
+<link rel="alternate" hreflang="es" href="https://imageget.rayyao.com/es/blog/keep-full-size-images.html" />
+<link rel="alternate" hreflang="pt-BR" href="https://imageget.rayyao.com/pt/blog/keep-full-size-images.html" />
+<link rel="alternate" hreflang="ko" href="https://imageget.rayyao.com/ko/blog/keep-full-size-images.html" />
+<link rel="alternate" hreflang="x-default" href="https://imageget.rayyao.com/blog/keep-full-size-images.html" />
+<style>
+  :root { --ink:#1d1d1f; --muted:#6e6e73; --line:rgba(0,0,0,.08); --indigo:#4f46e5; --grad:linear-gradient(135deg,#6366f1 0%,#8b5cf6 45%,#d946ef 100%); --bg-soft:#f5f5f7; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,Helvetica,Arial,sans-serif; color:var(--ink); line-height:1.7; -webkit-font-smoothing:antialiased; }
+  a { color:inherit; text-decoration:none; }
+  img { display:block; }
+  .wrap { width:100%; max-width:1120px; margin:0 auto; padding:0 24px; }
+  nav { position:sticky; top:0; z-index:50; background:rgba(255,255,255,.72); -webkit-backdrop-filter:saturate(180%) blur(20px); backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  .nav-inner { display:flex; align-items:center; justify-content:space-between; height:64px; }
+  .brand { display:flex; align-items:center; gap:10px; font-weight:700; font-size:18px; letter-spacing:-.01em; }
+  .brand .logo { width:34px; height:34px; border-radius:9px; flex:none; object-fit:cover; box-shadow:0 2px 10px rgba(0,0,0,.16); }
+  .nav-links { display:flex; align-items:center; gap:28px; font-size:14px; font-weight:500; color:#424245; }
+  .nav-links a { transition:color .2s; }
+  .nav-links a:hover { color:var(--indigo); }
+  .lang { display:flex; align-items:center; gap:4px; font-size:13px; font-weight:600; }
+  .lang a { color:var(--muted); padding:4px 7px; border-radius:6px; }
+  .lang a.active { color:var(--ink); background:#e9e9ee; }
+  .lang a:hover { color:var(--indigo); }
+  .btn { display:inline-flex; align-items:center; justify-content:center; gap:8px; font-weight:600; border-radius:999px; cursor:pointer; transition:transform .15s ease, box-shadow .2s ease; border:none; font-family:inherit; }
+  .btn-sm { padding:9px 18px; font-size:14px; }
+  .btn-primary { background:var(--ink); color:#fff; }
+  main { max-width:760px; margin:0 auto; padding:64px 24px 96px; }
+  .back { display:inline-block; font-size:14px; font-weight:600; color:var(--muted); margin-bottom:28px; }
+  .back:hover { color:var(--indigo); }
+  h1 { font-size:clamp(30px,5vw,42px); font-weight:800; letter-spacing:-.02em; line-height:1.15; }
+  .meta { color:var(--muted); font-size:14px; margin:12px 0 32px; }
+  h2 { font-size:22px; font-weight:700; letter-spacing:-.01em; margin:36px 0 12px; }
+  h3 { font-size:17px; font-weight:700; letter-spacing:-.01em; margin:24px 0 8px; }
+  p { color:#3c3c43; margin-bottom:16px; }
+  ol, ul { padding-left:24px; margin:0 0 16px; color:#3c3c43; }
+  li { margin-bottom:8px; }
+  .cta { background:var(--grad); border-radius:20px; padding:36px 28px; margin:32px 0; text-align:center; color:#fff; }
+  .cta h2 { font-size:24px; font-weight:800; letter-spacing:-.02em; margin-bottom:10px; color:#fff; }
+  .cta p { color:rgba(255,255,255,.92); font-size:16px; margin:0 auto 20px; max-width:460px; }
+  .cta .btn { background:#fff; color:#111; padding:12px 26px; font-size:15px; }
+  footer { border-top:1px solid var(--line); padding:56px 0 40px; background:var(--bg-soft); }
+  .foot-grid { display:flex; justify-content:space-between; gap:32px; flex-wrap:wrap; }
+  .foot-col h4 { font-size:13px; font-weight:700; text-transform:uppercase; letter-spacing:.1em; color:var(--muted); margin-bottom:14px; }
+  .foot-col a { display:block; color:#424245; font-size:14px; padding:5px 0; }
+  .foot-col a:hover { color:var(--indigo); }
+  .foot-bottom { margin-top:40px; padding-top:24px; border-top:1px solid var(--line); display:flex; justify-content:space-between; gap:16px; flex-wrap:wrap; color:var(--muted); font-size:13px; }
+  @media (max-width:960px) { .nav-links { display:none; } }
+  @media (max-width: 520px) {
+    .nav-inner { gap: 10px; }
+    .brand { font-size: 16px; gap: 8px; }
+    .brand .logo { width: 30px; height: 30px; }
+    .lang { gap: 0; font-size: 12px; }
+    .lang a { padding: 4px 4px; }
+  }
+  @media (max-width: 470px) {
+    .nav-inner > .btn-sm { display: none; }
+  }
+</style>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-6EVZZKY1KC"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-6EVZZKY1KC');
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Que signifie le nombre en haut ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "C'est le nombre d'images qui correspondent à votre plage de taille, sur toutes celles qu'ImageGet a trouvées sur la page. Remonter le minimum, par exemple à 1000 pixels, est le moyen le plus rapide d'écarter icônes et avatars."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Le filtrage réduit-il la qualité de ce que j'enregistre ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Non. Le filtre décide seulement quelles images apparaissent dans la grille. Ce que vous sélectionnez est enregistré à la résolution diffusée par la page, sans recompression par ImageGet."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Cela fonctionne-t-il aussi pour les vidéos ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Non. Smart Filtering concerne les images des pages web. Pour les vidéos, l'app liste les résolutions proposées par la page : vous y choisissez une version."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://imageget.rayyao.com/fr/blog/keep-full-size-images.html"
+  },
+  "headline": "Ne garder que les images en taille réelle – Guide",
+  "description": "Une page cache des dizaines d'icônes et de vignettes derrière les photos que vous voulez vraiment. Voici comment le filtre de taille d'ImageGet ne laisse que les images en pleine résolution.",
+  "image": "https://imageget.rayyao.com/images/imageget-main.png",
+  "datePublished": "2026-11-29",
+  "dateModified": "2026-11-29",
+  "inLanguage": "fr",
+  "author": {
+    "@type": "Person",
+    "name": "@elaine20230910",
+    "url": "https://x.com/elaine20230910"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "ImageGet",
+    "url": "https://imageget.rayyao.com/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://imageget.rayyao.com/images/imageget.png"
+    }
+  }
+}
+</script>
+</head>
+<body>
+
+<nav>
+  <div class="wrap nav-inner">
+    <a href="../index.html" class="brand">
+      <img class="logo" src="../../images/imageget.png" alt="Logo ImageGet" />
+      ImageGet
+    </a>
+    <div class="nav-links">
+      <a href="../index.html#features">Fonctionnalités</a>
+      <a href="../index.html#how">Comment ça marche</a>
+      <a href="../index.html#pricing">Premium</a>
+      <a href="../index.html#faq">FAQ</a>
+      <a href="../blog.html">Blog</a>
+    </div>
+        <div class="lang">
+      <a href="../../blog/keep-full-size-images.html">EN</a>
+      <a href="../../de/blog/keep-full-size-images.html">DE</a>
+      <a href="keep-full-size-images.html" class="active">FR</a>
+      <a href="../../it/blog/keep-full-size-images.html">IT</a>
+      <a href="../../ja/blog/keep-full-size-images.html">JA</a>
+      <a href="../../es/blog/keep-full-size-images.html">ES</a>
+      <a href="../../pt/blog/keep-full-size-images.html">PT</a>
+      <a href="../../ko/blog/keep-full-size-images.html">KO</a>
+    </div>
+    <a href="https://apps.apple.com/us/app/imageget-downloader-from-web/id878190312" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Télécharger</a>
+  </div>
+</nav>
+
+<main>
+  <a class="back" href="../blog.html">← Tous les articles</a>
+  <h1>Ne garder que les images en taille réelle – Guide</h1>
+  <p class="meta">29 novembre 2026 · <a href="https://x.com/elaine20230910" target="_blank" rel="noopener">@elaine20230910</a></p>
+
+  <p>Enregistrer une page de la façon habituelle revient à accepter ce que le site décide d'envoyer : une photo d'en-tête en 2000 pixels, la même en 480, une rangée d'icônes sociales en 626, des avatars, des logos, des tuiles de fond. ImageGet les récupère toutes, puis vous laisse trier le tas par taille avant de télécharger quoi que ce soit. C'est de ce filtre qu'il s'agit ici.</p>
+
+  <div class="cta">
+    <p>Téléchargez ImageGet gratuitement — gardez les photos, laissez le reste.</p>
+    <a href="https://apps.apple.com/us/app/imageget-downloader-from-web/id878190312" target="_blank" rel="noopener" class="btn">Télécharger ImageGet</a>
+  </div>
+
+  <h2>Étape 1 : collez l'URL de la page</h2>
+  <p>Ouvrez ImageGet et collez le lien dans <em>Download From Web</em>, ou ouvrez le site dans le navigateur intégré de l'app. ImageGet analyse la page et rassemble chaque référence d'image trouvée — y compris les différentes tailles qu'un site sert pour la même photo, et les images qui ne se chargent qu'au défilement.</p>
+
+  <img src="../../images/imageget-main.png" alt="Coller l'URL d'une page dans ImageGet" loading="lazy" style="width:100%;max-width:340px;margin:24px auto 8px;display:block;border-radius:20px;border:2px solid rgba(0,0,0,.14);box-shadow:0 12px 30px rgba(0,0,0,.14);" />
+
+  <h2>Étape 2 : lisez la grille, pas la page</h2>
+  <p>Chaque vignette de la grille de résultats porte sa vraie taille en pixels et son format — <code>1974 × 828 webp</code>, <code>626 × 626 jpg</code>, etc. Cette indication est l'essentiel : la petite icône que vous n'aviez jamais remarquée est souvent plus grande qu'on ne croit, et la photo que vous voulez existe parfois en deux tailles. L'en-tête indique combien d'images correspondent à la plage actuelle sur tout ce qui a été trouvé, par exemple <em>49/154</em>.</p>
+
+  <h2>Étape 3 : réglez la plage de taille</h2>
+  <p>Un curseur en bas de l'écran fixe la plage de pixels qu'ImageGet garde à l'écran. Remontez la poignée basse pour écarter tout ce qui est petit — icônes, avatars, logos, formes décoratives — et la grille se réduit aux vraies photos. La poignée haute fait l'inverse : plafonnez-la si vous ne voulez pas emporter un fichier de 4000 pixels que vous ne regarderez que sur un téléphone.</p>
+  <p>Surveillez le nombre en haut pendant que vous glissez. S'il bouge à peine, votre plancher est encore trop bas ; s'il tombe à zéro, vous avez dépassé la taille des images recherchées.</p>
+
+  <img src="../../images/iphone-4.webp" alt="Le curseur de taille et la grille avec les dimensions en pixels dans ImageGet" loading="lazy" style="width:100%;max-width:340px;margin:24px auto 8px;display:block;border-radius:20px;border:2px solid rgba(0,0,0,.14);box-shadow:0 12px 30px rgba(0,0,0,.14);" />
+
+  <h2>Étape 4 : sélectionnez les bonnes et téléchargez</h2>
+  <p>Touchez les images voulues — la vignette prend une coche et le compteur en bas se met à jour — puis téléchargez-les d'un coup. Elles sont enregistrées à la résolution que la page diffuse. ImageGet ne recompresse ni ne redimensionne rien : le fichier conservé est celui que le site a envoyé.</p>
+
+  <img src="../../images/iphone-5.webp" alt="Sélectionner des images en pleine résolution dans la grille ImageGet" loading="lazy" style="width:100%;max-width:340px;margin:24px auto 8px;display:block;border-radius:20px;border:2px solid rgba(0,0,0,.14);box-shadow:0 12px 30px rgba(0,0,0,.14);" />
+
+  <h2>Ce que le filtre retire vraiment</h2>
+  <p>Les pages contiennent rarement une seule copie d'une image. Une photo est souvent servie en quatre largeurs pour que téléphones et ordinateurs reçoivent chacun un fichier adapté ; l'interface autour ajoute des icônes, un logo, un avatar de la taille d'un favicon, des bandes dégradées et des formes décoratives. Sur un article typique, la majeure partie de ce qu'ImageGet trouve n'est pas ce que vous êtes venu chercher. Trier par taille est le moyen le plus rapide de séparer les deux groupes : le décor de page est presque toujours petit, les photographies presque toujours grandes.</p>
+
+  <h2>Astuces pour un résultat propre</h2>
+  <ul>
+    <li><strong>Commencez haut, redescendez</strong> — fixez d'abord un minimum autour de 1000 pixels ; si la grille semble vide, baissez pas à pas.</li>
+    <li><strong>Même photo, deux tailles</strong> — si une image apparaît deux fois, gardez la plus grande et laissez l'autre : c'est la même image servie pour des écrans différents.</li>
+    <li><strong>Regardez le format</strong> — les vignettes <code>webp</code> sont en général des photos de la page, les minuscules <code>jpg</code> et <code>png</code> souvent des icônes.</li>
+    <li><strong>Filtrer ne change jamais la qualité</strong> — le filtre masque des images dans la grille, il ne les rééchantillonne pas.</li>
+  </ul>
+
+  <h2>FAQ</h2>
+  <h3>Que signifie le nombre en haut ?</h3>
+  <p>C'est le nombre d'images qui correspondent à votre plage de taille, sur toutes celles qu'ImageGet a trouvées sur la page. Remonter le minimum, par exemple à 1000 pixels, est le moyen le plus rapide d'écarter icônes et avatars.</p>
+  <h3>Le filtrage réduit-il la qualité de ce que j'enregistre ?</h3>
+  <p>Non. Le filtre décide seulement quelles images apparaissent dans la grille. Ce que vous sélectionnez est enregistré à la résolution diffusée par la page, sans recompression par ImageGet.</p>
+  <h3>Cela fonctionne-t-il aussi pour les vidéos ?</h3>
+  <p>Non. Smart Filtering concerne les images des pages web. Pour les vidéos, l'app liste les résolutions proposées par la page : vous y choisissez une version.</p>
+
+  <div class="cta">
+    <h2>Voir. Enregistrer. Simple.</h2>
+    <p>Téléchargez ImageGet gratuitement et ne gardez que les images qui en valent la peine.</p>
+    <a href="https://apps.apple.com/us/app/imageget-downloader-from-web/id878190312" target="_blank" rel="noopener" class="btn">Télécharger ImageGet</a>
+  </div>
+
+  <h2>Guides connexes</h2>
+  <ul style="list-style:none;padding:0;margin:0 0 8px;">
+    <li style="margin:6px 0;"><a href="keep-full-size-images.html" style="color:var(--indigo);font-weight:600;">Ne garder que les images en taille réelle – Guide</a></li>
+<li style="margin:6px 0;"><a href="download-eporner-videos.html" style="color:var(--indigo);font-weight:600;">Télécharger des vidéos EPORNER – Guide</a></li>
+    <li style="margin:6px 0;"><a href="download-from-xvideos.html" style="color:var(--indigo);font-weight:600;">Télécharger des vidéos xVideos – Guide</a></li>
+    <li style="margin:6px 0;"><a href="download-bilibili-videos.html" style="color:var(--indigo);font-weight:600;">Télécharger des vidéos bilibili – Guide</a></li>
+    <li style="margin:6px 0;"><a href="download-manyvids-videos.html" style="color:var(--indigo);font-weight:600;">Télécharger des vidéos ManyVids – Guide</a></li>
+    <li style="margin:6px 0;"><a href="download-xnxx-videos.html" style="color:var(--indigo);font-weight:600;">Télécharger des vidéos XNXX – Guide</a></li>
+    <li style="margin:6px 0;"><a href="download-tnaflix-videos.html" style="color:var(--indigo);font-weight:600;">Télécharger des vidéos TNAFlix – Guide</a></li>
+    <li style="margin:6px 0;"><a href="download-redgifs-videos.html" style="color:var(--indigo);font-weight:600;">Télécharger des vidéos RedGifs – Guide</a></li>
+    <li style="margin:6px 0;"><a href="../supported-sites.html" style="color:var(--indigo);font-weight:600;">Tous les sites pris en charge</a></li>
+  </ul>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-col">
+        <a href="../index.html" class="brand" style="font-size:16px;">
+          <img class="logo" src="../../images/imageget.png" alt="Logo ImageGet" />
+          ImageGet
+        </a>
+        <p style="color:var(--muted);font-size:14px;margin-top:12px;max-width:260px;">Voir. Enregistrer. Simple. L'outil tout-en-un pour enregistrer des photos du web.</p>
+      </div>
+      <div class="foot-col">
+        <h4>Produit</h4>
+        <a href="../index.html#features">Fonctionnalités</a>
+        <a href="../index.html#how">Comment ça marche</a>
+        <a href="../index.html#pricing">Premium</a>
+        <a href="../supported-sites.html">Sites pris en charge</a>
+        <a href="../blog.html">Blog</a>
+      </div>
+      <div class="foot-col">
+        <h4>Support</h4>
+        <a href="../index.html#faq">FAQ</a>
+        <a href="../contact.html">Contact</a>
+        <a href="../support.html">Support</a>
+      </div>
+      <div class="foot-col">
+        <h4>Mentions légales</h4>
+        <a href="../privacy.html">Confidentialité</a>
+        <a href="../terms.html">Conditions d'utilisation</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 ImageGet. Tous droits réservés.</span>
+      <span>ImageGet - Downloader From Web</span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

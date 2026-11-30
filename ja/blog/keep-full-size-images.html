@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<link rel="canonical" href="https://imageget.rayyao.com/ja/blog/keep-full-size-images.html" />
+<meta property="og:site_name" content="ImageGet" />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://imageget.rayyao.com/ja/blog/keep-full-size-images.html" />
+<meta property="og:title" content="ページ内の原寸画像だけを残す方法 — ImageGet" />
+<meta property="og:description" content="ページには、欲しい写真の後ろに何十ものアイコンやサムネイルが隠れています。ImageGet のサイズ絞り込みで、原寸の画像だけを残す方法を紹介します。" />
+<meta property="og:image" content="https://imageget.rayyao.com/images/og-keep-full-size-images.jpg" />
+<meta property="og:image:type" content="image/jpeg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="ImageGet — Web の写真と動画をワンタップで保存" />
+<meta property="og:locale" content="ja_JP" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="ページ内の原寸画像だけを残す方法 — ImageGet" />
+<meta name="twitter:description" content="ページには、欲しい写真の後ろに何十ものアイコンやサムネイルが隠れています。ImageGet のサイズ絞り込みで、原寸の画像だけを残す方法を紹介します。" />
+<meta name="twitter:image" content="https://imageget.rayyao.com/images/og-keep-full-size-images.jpg" />
+<title>ページ内の原寸画像だけを残す方法 — ImageGet</title>
+<meta name="description" content="ページには、欲しい写真の後ろに何十ものアイコンやサムネイルが隠れています。ImageGet のサイズ絞り込みで、原寸の画像だけを残す方法を紹介します。" />
+<link rel="icon" type="image/png" href="../../images/imageget.png" />
+<meta name="google-site-verification" content="fKMPGIHzQejo5i1IyGI4EdbKFSJUtiFocqQJe095gkk" />
+<link rel="alternate" hreflang="en" href="https://imageget.rayyao.com/blog/keep-full-size-images.html" />
+<link rel="alternate" hreflang="de" href="https://imageget.rayyao.com/de/blog/keep-full-size-images.html" />
+<link rel="alternate" hreflang="fr" href="https://imageget.rayyao.com/fr/blog/keep-full-size-images.html" />
+<link rel="alternate" hreflang="it" href="https://imageget.rayyao.com/it/blog/keep-full-size-images.html" />
+<link rel="alternate" hreflang="ja" href="https://imageget.rayyao.com/ja/blog/keep-full-size-images.html" />
+<link rel="alternate" hreflang="es" href="https://imageget.rayyao.com/es/blog/keep-full-size-images.html" />
+<link rel="alternate" hreflang="pt-BR" href="https://imageget.rayyao.com/pt/blog/keep-full-size-images.html" />
+<link rel="alternate" hreflang="ko" href="https://imageget.rayyao.com/ko/blog/keep-full-size-images.html" />
+<link rel="alternate" hreflang="x-default" href="https://imageget.rayyao.com/blog/keep-full-size-images.html" />
+<style>
+  :root { --ink:#1d1d1f; --muted:#6e6e73; --line:rgba(0,0,0,.08); --indigo:#4f46e5; --grad:linear-gradient(135deg,#6366f1 0%,#8b5cf6 45%,#d946ef 100%); --bg-soft:#f5f5f7; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,Helvetica,Arial,sans-serif; color:var(--ink); line-height:1.7; -webkit-font-smoothing:antialiased; }
+  a { color:inherit; text-decoration:none; }
+  img { display:block; }
+  .wrap { width:100%; max-width:1120px; margin:0 auto; padding:0 24px; }
+  nav { position:sticky; top:0; z-index:50; background:rgba(255,255,255,.72); -webkit-backdrop-filter:saturate(180%) blur(20px); backdrop-filter:saturate(180%) blur(20px); border-bottom:1px solid var(--line); }
+  .nav-inner { display:flex; align-items:center; justify-content:space-between; height:64px; }
+  .brand { display:flex; align-items:center; gap:10px; font-weight:700; font-size:18px; letter-spacing:-.01em; }
+  .brand .logo { width:34px; height:34px; border-radius:9px; flex:none; object-fit:cover; box-shadow:0 2px 10px rgba(0,0,0,.16); }
+  .nav-links { display:flex; align-items:center; gap:28px; font-size:14px; font-weight:500; color:#424245; }
+  .nav-links a { transition:color .2s; }
+  .nav-links a:hover { color:var(--indigo); }
+  .lang { display:flex; align-items:center; gap:4px; font-size:13px; font-weight:600; }
+  .lang a { color:var(--muted); padding:4px 7px; border-radius:6px; }
+  .lang a.active { color:var(--ink); background:#e9e9ee; }
+  .lang a:hover { color:var(--indigo); }
+  .btn { display:inline-flex; align-items:center; justify-content:center; gap:8px; font-weight:600; border-radius:999px; cursor:pointer; transition:transform .15s ease, box-shadow .2s ease; border:none; font-family:inherit; }
+  .btn-sm { padding:9px 18px; font-size:14px; }
+  .btn-primary { background:var(--ink); color:#fff; }
+  main { max-width:760px; margin:0 auto; padding:64px 24px 96px; }
+  .back { display:inline-block; font-size:14px; font-weight:600; color:var(--muted); margin-bottom:28px; }
+  .back:hover { color:var(--indigo); }
+  h1 { font-size:clamp(30px,5vw,42px); font-weight:800; letter-spacing:-.02em; line-height:1.15; }
+  .meta { color:var(--muted); font-size:14px; margin:12px 0 32px; }
+  h2 { font-size:22px; font-weight:700; letter-spacing:-.01em; margin:36px 0 12px; }
+  h3 { font-size:17px; font-weight:700; letter-spacing:-.01em; margin:24px 0 8px; }
+  p { color:#3c3c43; margin-bottom:16px; }
+  ol, ul { padding-left:24px; margin:0 0 16px; color:#3c3c43; }
+  li { margin-bottom:8px; }
+  .cta { background:var(--grad); border-radius:20px; padding:36px 28px; margin:32px 0; text-align:center; color:#fff; }
+  .cta h2 { font-size:24px; font-weight:800; letter-spacing:-.02em; margin-bottom:10px; color:#fff; }
+  .cta p { color:rgba(255,255,255,.92); font-size:16px; margin:0 auto 20px; max-width:460px; }
+  .cta .btn { background:#fff; color:#111; padding:12px 26px; font-size:15px; }
+  footer { border-top:1px solid var(--line); padding:56px 0 40px; background:var(--bg-soft); }
+  .foot-grid { display:flex; justify-content:space-between; gap:32px; flex-wrap:wrap; }
+  .foot-col h4 { font-size:13px; font-weight:700; text-transform:uppercase; letter-spacing:.1em; color:var(--muted); margin-bottom:14px; }
+  .foot-col a { display:block; color:#424245; font-size:14px; padding:5px 0; }
+  .foot-col a:hover { color:var(--indigo); }
+  .foot-bottom { margin-top:40px; padding-top:24px; border-top:1px solid var(--line); display:flex; justify-content:space-between; gap:16px; flex-wrap:wrap; color:var(--muted); font-size:13px; }
+  @media (max-width:960px) { .nav-links { display:none; } }
+  @media (max-width: 520px) {
+    .nav-inner { gap: 10px; }
+    .brand { font-size: 16px; gap: 8px; }
+    .brand .logo { width: 30px; height: 30px; }
+    .lang { gap: 0; font-size: 12px; }
+    .lang a { padding: 4px 4px; }
+  }
+  @media (max-width: 470px) {
+    .nav-inner > .btn-sm { display: none; }
+  }
+</style>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-6EVZZKY1KC"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-6EVZZKY1KC');
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "上部の数字は何ですか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "いまのサイズ範囲に該当する画像の枚数を、ページで見つかった全体に対して示しています。下限をたとえば 1000 ピクセルに上げるのが、アイコンやアバターを外す最短の方法です。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "絞り込むと保存画質は下がりますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "いいえ。絞り込みはグリッドに表示する画像を決めるだけです。選んだ画像はページが配信する解像度のまま保存され、ImageGet による再圧縮はありません。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "動画にも使えますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "いいえ。Smart Filtering は Web ページの画像向けです。動画はページが提供する解像度が一覧表示されるので、そこでバージョンを選びます。"
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://imageget.rayyao.com/ja/blog/keep-full-size-images.html"
+  },
+  "headline": "ページ内の原寸画像だけを残す方法",
+  "description": "ページには、欲しい写真の後ろに何十ものアイコンやサムネイルが隠れています。ImageGet のサイズ絞り込みで、原寸の画像だけを残す方法を紹介します。",
+  "image": "https://imageget.rayyao.com/images/imageget-main.png",
+  "datePublished": "2026-11-29",
+  "dateModified": "2026-11-29",
+  "inLanguage": "ja",
+  "author": {
+    "@type": "Person",
+    "name": "@elaine20230910",
+    "url": "https://x.com/elaine20230910"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "ImageGet",
+    "url": "https://imageget.rayyao.com/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://imageget.rayyao.com/images/imageget.png"
+    }
+  }
+}
+</script>
+</head>
+<body>
+
+<nav>
+  <div class="wrap nav-inner">
+    <a href="../index.html" class="brand">
+      <img class="logo" src="../../images/imageget.png" alt="ImageGet ロゴ" />
+      ImageGet
+    </a>
+    <div class="nav-links">
+      <a href="../index.html#features">機能</a>
+      <a href="../index.html#how">使い方</a>
+      <a href="../index.html#pricing">プレミアム</a>
+      <a href="../index.html#faq">FAQ</a>
+      <a href="../blog.html">ブログ</a>
+    </div>
+        <div class="lang">
+      <a href="../../blog/keep-full-size-images.html">EN</a>
+      <a href="../../de/blog/keep-full-size-images.html">DE</a>
+      <a href="../../fr/blog/keep-full-size-images.html">FR</a>
+      <a href="../../it/blog/keep-full-size-images.html">IT</a>
+      <a href="keep-full-size-images.html" class="active">JA</a>
+      <a href="../../es/blog/keep-full-size-images.html">ES</a>
+      <a href="../../pt/blog/keep-full-size-images.html">PT</a>
+      <a href="../../ko/blog/keep-full-size-images.html">KO</a>
+    </div>
+    <a href="https://apps.apple.com/us/app/imageget-downloader-from-web/id878190312" target="_blank" rel="noopener" class="btn btn-primary btn-sm">ダウンロード</a>
+  </div>
+</nav>
+
+<main>
+  <a class="back" href="../blog.html">← 記事一覧</a>
+  <h1>ページ内の原寸画像だけを残す方法</h1>
+  <p class="meta">2026年11月29日 · <a href="https://x.com/elaine20230910" target="_blank" rel="noopener">@elaine20230910</a></p>
+
+  <p>いつもの方法でページを保存すると、サイトが出すままのものが手に入ります。2000 ピクセルのメイン写真、同じ写真の 480 版、626 の SNS アイコン、アバター、ロゴ、背景のタイル。ImageGet はそれらをすべて集めたうえで、保存する前にサイズで選別できます。この記事で扱うのは、その絞り込みです。</p>
+
+  <div class="cta">
+    <p>ImageGet を無料でダウンロード — 写真だけ残して、余計なものは置いていきましょう。</p>
+    <a href="https://apps.apple.com/us/app/imageget-downloader-from-web/id878190312" target="_blank" rel="noopener" class="btn">ImageGetをダウンロード</a>
+  </div>
+
+  <h2>ステップ 1：ページの URL を貼り付ける</h2>
+  <p>ImageGet を開き、<em>Download From Web</em> にリンクを貼り付けるか、アプリ内ブラウザでサイトを開きます。ImageGet はページを読み取り、見つけた画像参照をすべて集めます。同じ写真の別サイズや、スクロールして初めて読み込まれる画像も含まれます。</p>
+
+  <img src="../../images/imageget-main.png" alt="ImageGet にページの URL を貼り付ける様子" loading="lazy" style="width:100%;max-width:340px;margin:24px auto 8px;display:block;border-radius:20px;border:2px solid rgba(0,0,0,.14);box-shadow:0 12px 30px rgba(0,0,0,.14);" />
+
+  <h2>ステップ 2：ページではなくグリッドを見る</h2>
+  <p>結果グリッドの各タイルには、実際のピクセルサイズと形式が表示されます——<code>1974 × 828 webp</code>、<code>626 × 626 jpg</code> など。ここが肝心です。気づかなかった小さなアイコンは思ったより大きいことが多く、欲しい写真が別サイズで二重に存在することもあります。上部には、いまの範囲に何枚が該当するかが<em>49/154</em> のように表示されます。</p>
+
+  <h2>ステップ 3：サイズの範囲を決める</h2>
+  <p>画面下部のスライダーで、ImageGet が表示するピクセル範囲を決めます。下のつまみを上げると小さいもの——アイコン、アバター、ロゴ、飾りの図形——が消え、グリッドは本当の写真だけになります。上のつまみは逆方向で、スマートフォンでしか見ない 4000 ピクセルのファイルを抱えたくないときに上限を下げます。</p>
+  <p>ドラッグ中は上部の数字を見てください。ほとんど動かないなら下限がまだ低すぎ、ゼロになるなら欲しい画像のサイズを通り過ぎています。</p>
+
+  <img src="../../images/iphone-4.webp" alt="ImageGet のサイズスライダーとピクセル寸法つきのグリッド" loading="lazy" style="width:100%;max-width:340px;margin:24px auto 8px;display:block;border-radius:20px;border:2px solid rgba(0,0,0,.14);box-shadow:0 12px 30px rgba(0,0,0,.14);" />
+
+  <h2>ステップ 4：残すものを選んでダウンロード</h2>
+  <p>欲しい画像をタップするとタイルにチェックが付き、下部のカウンターが更新されます。まとめてダウンロードすると、ページが配信している解像度のまま写真ライブラリに保存されます。ImageGet が再圧縮や縮小をすることはなく、保存されるファイルはサイトが送ったファイルそのものです。</p>
+
+  <img src="../../images/iphone-5.webp" alt="ImageGet のグリッドで原寸画像を選択する様子" loading="lazy" style="width:100%;max-width:340px;margin:24px auto 8px;display:block;border-radius:20px;border:2px solid rgba(0,0,0,.14);box-shadow:0 12px 30px rgba(0,0,0,.14);" />
+
+  <h2>絞り込みが実際に取り除いているもの</h2>
+  <p>ページに画像のコピーが 1 枚しかないことはまれです。1 枚の写真が 4 つの幅で配信され、スマートフォンとパソコンがそれぞれ適したファイルを受け取るようになっています。さらに周囲の UI がアイコン、ロゴ、ファビコン大のアバター、グラデーションの帯、装飾図形を加えます。よくある記事では、ImageGet が見つけるものの大半は目的の写真ではありません。サイズで並べ替えるのが両者を分ける最短の方法です——ページの飾りはほぼ必ず小さく、写真はほぼ必ず大きいからです。</p>
+
+  <h2>きれいに仕上げるコツ</h2>
+  <ul>
+    <li><strong>高く始めて下げる</strong> — まず下限を 1000 ピクセル前後に設定し、グリッドが空に見えたら少しずつ下げます。</li>
+    <li><strong>同じ写真が 2 サイズ</strong> — 同じ画像が 2 回出てきたら大きいほうを残し、もう一方は外します。画面幅ごとに配信された同じ画像です。</li>
+    <li><strong>形式の表示を見る</strong> — <code>webp</code> のタイルはページの写真であることが多く、小さな <code>jpg</code> や <code>png</code> はアイコンのことが多いです。</li>
+    <li><strong>絞り込みで画質は変わらない</strong> — グリッドから隠すだけで、再サンプリングはしません。</li>
+  </ul>
+
+  <h2>よくある質問</h2>
+  <h3>上部の数字は何ですか？</h3>
+  <p>いまのサイズ範囲に該当する画像の枚数を、ページで見つかった全体に対して示しています。下限をたとえば 1000 ピクセルに上げるのが、アイコンやアバターを外す最短の方法です。</p>
+  <h3>絞り込むと保存画質は下がりますか？</h3>
+  <p>いいえ。絞り込みはグリッドに表示する画像を決めるだけです。選んだ画像はページが配信する解像度のまま保存され、ImageGet による再圧縮はありません。</p>
+  <h3>動画にも使えますか？</h3>
+  <p>いいえ。Smart Filtering は Web ページの画像向けです。動画はページが提供する解像度が一覧表示されるので、そこでバージョンを選びます。</p>
+
+  <div class="cta">
+    <h2>見つけて、保存。かんたんに。</h2>
+    <p>ImageGet を無料でダウンロードして、残す価値のある画像だけを保存しましょう。</p>
+    <a href="https://apps.apple.com/us/app/imageget-downloader-from-web/id878190312" target="_blank" rel="noopener" class="btn">ImageGetをダウンロード</a>
+  </div>
+
+  <h2>関連ガイド</h2>
+  <ul style="list-style:none;padding:0;margin:0 0 8px;">
+    <li style="margin:6px 0;"><a href="keep-full-size-images.html" style="color:var(--indigo);font-weight:600;">ページ内の原寸画像だけを残す方法</a></li>
+<li style="margin:6px 0;"><a href="download-eporner-videos.html" style="color:var(--indigo);font-weight:600;">EPORNER の動画をダウンロードする方法</a></li>
+    <li style="margin:6px 0;"><a href="download-from-xvideos.html" style="color:var(--indigo);font-weight:600;">xVideos の動画をダウンロードする方法</a></li>
+    <li style="margin:6px 0;"><a href="download-bilibili-videos.html" style="color:var(--indigo);font-weight:600;">bilibili の動画をダウンロードする方法</a></li>
+    <li style="margin:6px 0;"><a href="download-manyvids-videos.html" style="color:var(--indigo);font-weight:600;">ManyVids の動画をダウンロードする方法</a></li>
+    <li style="margin:6px 0;"><a href="download-xnxx-videos.html" style="color:var(--indigo);font-weight:600;">XNXX の動画をダウンロードする方法</a></li>
+    <li style="margin:6px 0;"><a href="download-tnaflix-videos.html" style="color:var(--indigo);font-weight:600;">TNAFlix の動画をダウンロードする方法</a></li>
+    <li style="margin:6px 0;"><a href="download-redgifs-videos.html" style="color:var(--indigo);font-weight:600;">RedGifs の動画をダウンロードする方法</a></li>
+    <li style="margin:6px 0;"><a href="../supported-sites.html" style="color:var(--indigo);font-weight:600;">対応サイトをすべて見る</a></li>
+  </ul>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-col">
+        <a href="../index.html" class="brand" style="font-size:16px;">
+          <img class="logo" src="../../images/imageget.png" alt="ImageGet ロゴ" />
+          ImageGet
+        </a>
+        <p style="color:var(--muted);font-size:14px;margin-top:12px;max-width:260px;">見つけて、保存。かんたんに。Webのためのオールインワン画像保存アプリ。</p>
+      </div>
+      <div class="foot-col">
+        <h4>製品</h4>
+        <a href="../index.html#features">機能</a>
+        <a href="../index.html#how">使い方</a>
+        <a href="../index.html#pricing">プレミアム</a>
+        <a href="../supported-sites.html">対応サイト</a>
+        <a href="../blog.html">ブログ</a>
+      </div>
+      <div class="foot-col">
+        <h4>サポート</h4>
+        <a href="../index.html#faq">FAQ</a>
+        <a href="../contact.html">お問い合わせ</a>
+        <a href="../support.html">サポート</a>
+      </div>
+      <div class="foot-col">
+        <h4>法的情報</h4>
+        <a href="../privacy.html">プライバシーポリシー</a>
+        <a href="../terms.html">利用規約</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 ImageGet. All rights reserved.</span>
+      <span>ImageGet - Downloader From Web</span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
